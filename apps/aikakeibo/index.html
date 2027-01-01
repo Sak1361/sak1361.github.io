@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>チャットでつけるAI家計簿 - 話しかけるだけで記録できる端末内完結の家計簿 | iOSアプリ</title>
+<meta name="description" content="普段の言葉で送るだけで収支を記録できるiOS家計簿アプリ。レシートやクレカ明細のスクショ一括読み取り、分割払い管理、カレンダー・予算・分析に対応。家計データは外部AIへ送信せず端末内で処理します。">
+<link rel="canonical" href="https://sak1361.github.io/apps/aikakeibo/">
+<meta property="og:title" content="チャットでつけるAI家計簿 - 端末内完結の家計簿アプリ">
+<meta property="og:description" content="チャット感覚で収支を記録。明細スクショの一括取り込みや分割払い管理、予算・分析まで端末内で完結。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sak1361.github.io/apps/aikakeibo/">
+<meta property="og:image" content="https://sak1361.github.io/assets/icons/aikakeibo.png">
+<meta property="og:site_name" content="sak1361 Apps">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="チャットでつけるAI家計簿 - 端末内完結の家計簿アプリ">
+<meta name="twitter:description" content="チャット感覚で収支を記録。明細スクショの一括取り込みや分割払い管理、予算・分析まで端末内で完結。">
+<meta name="twitter:image" content="https://sak1361.github.io/assets/icons/aikakeibo.png">
+<link rel="alternate" hreflang="ja" href="https://sak1361.github.io/apps/aikakeibo/">
+<link rel="alternate" hreflang="en" href="https://sak1361.github.io/apps/aikakeibo/">
+<link rel="stylesheet" href="../../assets/css/common.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "チャットでつけるAI家計簿",
+  "alternateName": "Chat AI Kakeibo",
+  "description": "普段の言葉で送るだけで収支を記録できる端末内完結のiOS家計簿アプリ。明細スクショ一括読み取り、定期収支、予算、分析に対応。",
+  "url": "https://sak1361.github.io/apps/aikakeibo/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "iOS",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "image": "https://sak1361.github.io/assets/icons/aikakeibo.png",
+  "author": { "@type": "Person", "name": "sak1361" }
+}
+</script>
+</head>
+<body>
+
+<div class="app-landing" id="app-landing-root"></div>
+
+<footer class="site-footer">
+  <p>&copy; 2027 sak1361. All rights reserved.</p>
+</footer>
+
+<script src="../../assets/js/common.js"></script>
+<script src="../../assets/js/app-landing.js"></script>
+<script>
+renderAppLanding({
+  id: 'aikakeibo',
+  basePath: '../../',
+  ja: {
+    threadTitle: '【チャットでつけるAI家計簿】総合スレ',
+    sections: [
+      {
+        title: 'チャットでそのまま家計簿',
+        content: `<ul class="app-landing__features">
+          <li><strong>自然な文章で記録</strong> — 「今日のランチ980円」のように送るだけで日付・金額・店名・カテゴリを仕分け</li>
+          <li><strong>訂正や確認も会話で</strong> — 金額や日付の変更、取り消し、「今月いくら使った？」の照会に対応</li>
+          <li><strong>手動入力もそのまま使える</strong> — AI機能をオフにしても、登録・検索・集計・予算・定期収支はすべて動作</li>
+        </ul>`
+      },
+      {
+        title: 'レシート・クレカ明細の一括取り込み',
+        content: `<ul class="app-landing__features">
+          <li><strong>明細スクショから複数件を抽出</strong> — カードや口座の利用明細画像からまとめて候補を作成</li>
+          <li><strong>分割払いの予定化</strong> — 分割回数を読み取り、経過分の記録と今後の支払予定へ自動按分</li>
+          <li><strong>登録前チェック</strong> — 重複候補や分類を確認してから保存可能</li>
+        </ul>`
+      },
+      {
+        title: 'カレンダー・定期収支・分析',
+        content: `<ul class="app-landing__features">
+          <li><strong>カレンダーと予定管理</strong> — 日・月・年の切り替え、家賃やサブスクの定期収支、祝日スキップに対応</li>
+          <li><strong>予算と6か月先の見通し</strong> — カテゴリ別の内訳、固定費と変動費の比率、今後の収支見通しをグラフ表示</li>
+          <li><strong>台帳の整理提案</strong> — 重複の可能性がある明細やカテゴリの見直し候補を端末内で点検</li>
+        </ul>`
+      },
+      {
+        title: '端末内処理と料金プラン',
+        content: `<ul class="app-landing__features">
+          <li><strong>外部AIへの送信なし</strong> — 家計データは端末内に保存し、Apple内蔵AIや端末内モデルで処理</li>
+          <li><strong>データ移行・バックアップ</strong> — iCloudバックアップと復元、他社家計簿CSVの取り込み、アプリロックに対応</li>
+          <li><strong>基本無料＋買い切りProプラン</strong> — 基本機能（カスタムカテゴリ10個・定期収支5件・予算5件・読み込み・iCloudバックアップ）は無料。買い切りのProプランで上限解除・手動書き出し（CSV/バックアップ）・広告非表示を解放可能</li>
+        </ul>`
+      }
+    ]
+  },
+  en: {
+    threadTitle: '【Chat AI Kakeibo】Thread',
+    sections: [
+      {
+        title: 'Log Expenses Like a Chat',
+        content: `<ul class="app-landing__features">
+          <li><strong>Natural text entry</strong> — Type lines like "Lunch 980 yen today" to parse date, amount, merchant, and category</li>
+          <li><strong>Edit and query in chat</strong> — Update amounts or dates, undo entries, or ask how much you spent this month</li>
+          <li><strong>Works without AI too</strong> — Manual entry, search, budgets, recurring rules, and charts all work offline with AI turned off</li>
+        </ul>`
+      },
+      {
+        title: 'Receipt & Statement Screenshot Import',
+        content: `<ul class="app-landing__features">
+          <li><strong>Batch statement extraction</strong> — Import multiple transactions at once from card or bank screenshots</li>
+          <li><strong>Installment scheduling</strong> — Split multi-month installments into past records and upcoming scheduled entries</li>
+          <li><strong>Review before saving</strong> — Check duplicates and categories before committing changes</li>
+        </ul>`
+      },
+      {
+        title: 'Calendar, Recurring Entries & Analytics',
+        content: `<ul class="app-landing__features">
+          <li><strong>Calendar & schedules</strong> — Switch day/month views, manage rent and subscriptions, and skip holidays</li>
+          <li><strong>Budgets & 6-month forecast</strong> — View category breakdowns, fixed vs. variable ratios, and projected cashflow</li>
+          <li><strong>Ledger audit</strong> — Review potential duplicates and category mismatches directly on device</li>
+        </ul>`
+      },
+      {
+        title: 'On-Device Processing & Pricing',
+        content: `<ul class="app-landing__features">
+          <li><strong>No external AI uploads</strong> — Financial records stay on your device and use Apple on-device models or local downloadable models</li>
+          <li><strong>Backup & migration</strong> — iCloud Drive backup/restore, CSV import from other apps, and Face ID / passcode lock</li>
+          <li><strong>Free core + one-time Pro Plan</strong> — Core features (up to 10 custom categories, 5 recurring rules, 5 budgets, import, and iCloud backup) are free. Optional one-time Pro Plan removes limits, unlocks manual CSV/backup export, and hides ads</li>
+        </ul>`
+      }
+    ]
+  }
+});
+</script>
+
+</body>
+</html>

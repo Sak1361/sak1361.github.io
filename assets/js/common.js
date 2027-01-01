@@ -16,7 +16,8 @@ const APP_ICON_MAP = {
   'book.fill': '📚',
   'livephoto': '🎞️',
   'shippingbox.fill': '📦',
-  'function': '🧮'
+  'function': '🧮',
+  'yensign.circle.fill': '💴'
 };
 
 /* --- Language Toggle (localStorage で永続化) --- */

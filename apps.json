@@ -1,6 +1,20 @@
 {
   "apps": [
     {
+      "id": "aikakeibo",
+      "name_ja": "チャットでつけるAI家計簿",
+      "name_en": "Chat AI Kakeibo",
+      "description_ja": "会話で記録できる端末内完結の家計簿アプリ",
+      "description_en": "Local-first personal finance ledger with chat entry",
+      "icon": "yensign.circle.fill",
+      "icon_url": "./assets/icons/aikakeibo.png",
+      "color": "#1E88E5",
+      "released": true,
+      "has_privacy_policy": true,
+      "has_terms": true,
+      "app_store_url": ""
+    },
+    {
       "id": "my-3d-eye-training",
       "name_ja": "自由に立体視トレーニング",
       "name_en": "MyPicture 3D Eye Training",
